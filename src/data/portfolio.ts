@@ -252,6 +252,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       'Large Language Models (LLMs)',
       'Prompt Engineering',
       'Retrieval-Augmented Generation (RAG)',
+      'Embeddings',
       'Agentic AI',
     ],
   },
