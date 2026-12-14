@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#252B28"/>
+  <rect x="3" y="3" width="58" height="58" rx="11" stroke="#477A65" stroke-width="1.5" stroke-opacity="0.7"/>
+  <text
+    x="50%"
+    y="53%"
+    dominant-baseline="middle"
+    text-anchor="middle"
+    fill="#F7F8F6"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="26"
+    font-weight="600"
+    letter-spacing="1"
+  >AG</text>
+  <circle cx="50" cy="14" r="3" fill="#C5A45B"/>
+</svg>
